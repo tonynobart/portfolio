@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tony's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav> 
+        <ul> 
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#calculator">Calculator</a></li>
+        </ul>
+    </nav>
+    <!-- Header / About Me -->
+    <header>
+        <h1>Hello, I'm Tony</h1>
+        <p>I am a BSc IT student passionate about Software Development, Web & Mobile Development, Networking & Cybersecurity.</p>
+    </header>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Python & Java Programming</li>
+            <li>Networking & Cybersecurity</li>
+            <li>System Administration & IT Support</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project-card">
+            <h3>Calculator App</h3>
+            <p>Simple calculator using HTML, CSS & JavaScript</p>
+        </div>
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>My personal portfolio built to showcase my skills</p>
+        </div>
+    </section>
+    <section id="calculator">
+    <h2>Interactive Calculator</h2>
+
+    <input type="number" id="num1" placeholder="First number">
+    <input type="number" id="num2" placeholder="Second number">
+
+    <div class="buttons">
+        <button onclick="add()">Add</button>
+        <button onclick="subtract()">Subtract</button>
+        <button onclick="multiply()">Multiply</button>
+        <button onclick="divide()">Divide</button>
+    </div>
+
+    <h3 id="result"></h3>
+
+    <h3>History:</h3>
+    <ul id="history"></ul>
+</section>
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="formStatus"></p>
+</section>
+
+    <footer>
+        <p>Contact: tonynobart@gmail.com</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
